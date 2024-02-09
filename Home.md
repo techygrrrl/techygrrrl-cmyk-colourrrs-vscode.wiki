@@ -1,0 +1,3 @@
+- About CMYK colourrrs: https://blog.techygrrrl.stream/cmyk
+- VSCode Marketplace: https://marketplace.visualstudio.com/items?itemName=techygrrrl.techygrrrl-cmyk-colourrrs
+- Open VSX: https://open-vsx.org/extension/techygrrrl/techygrrrl-cmyk-colourrrs
